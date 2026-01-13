@@ -1,0 +1,154 @@
+.card {
+  background: white;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+}
+
+.card:hover {
+  background: #fafafa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  flex: 1;
+  word-break: break-word;
+}
+
+.delete-card-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+
+.delete-card-btn:hover {
+  background: rgba(220, 53, 69, 0.1);
+}
+
+.card-content {
+  padding: 0 20px 16px;
+}
+
+.content-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.content-item:last-child {
+  border-bottom: none;
+}
+
+.content-text {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  word-break: break-word;
+  white-space: pre-wrap;
+  padding: 4px 0;
+}
+
+.content-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.content-value {
+  color: #555;
+}
+
+.copy-btn {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  min-width: 32px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.copy-btn:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.copy-btn.copied {
+  background: #d4edda;
+  border-color: #c3e6cb;
+  color: #155724;
+}
+
+/* 移动端适配 */
+@media (max-width: 480px) {
+  .card-header {
+    padding: 12px 16px 10px;
+  }
+  
+  .card-title {
+    font-size: 15px;
+  }
+  
+  .delete-card-btn {
+    font-size: 18px;
+    padding: 2px 6px;
+    margin-left: 8px;
+  }
+  
+  .card-content {
+    padding: 0 16px 12px;
+  }
+  
+  .content-item {
+    gap: 8px;
+    padding: 6px 0;
+  }
+  
+  .content-text {
+    font-size: 13px;
+  }
+  
+  .content-label {
+    font-size: 13px;
+  }
+  
+  .content-value {
+    font-size: 13px;
+  }
+  
+  .copy-btn {
+    padding: 4px 6px;
+    min-width: 28px;
+    height: 24px;
+    font-size: 11px;
+  }
+}
